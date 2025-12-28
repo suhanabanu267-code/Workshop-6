@@ -1,0 +1,152 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Comic Sans MS", "Segoe UI", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #fce7f3, #fef3c7);
+    color: #334155;
+    padding: 40px;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    border-top: 6px solid #f472b6;
+}
+
+h1, h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #ec4899;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background: #fbbf24;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background: #f59e0b;
+}
+
+.btn-edit {
+    background: #34d399;
+    color: #ffffff;
+}
+
+.btn-edit:hover {
+    background: #10b981;
+}
+
+.btn-delete {
+    background: #f87171;
+    color: #ffffff;
+}
+
+.btn-delete:hover {
+    background: #ef4444;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+table thead {
+    background: #f472b6;
+    color: #ffffff;
+}
+
+table th,
+table td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #fef2f2;
+}
+
+table tbody tr:hover {
+    background-color: #fdf6fb;
+    transform: scale(1.02);
+    transition: 0.2s;
+}
+
+form {
+    margin-top: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #ec4899;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #fbbf24;
+    font-size: 14px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #f472b6;
+    box-shadow: 0 0 5px #f472b6;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+}
+
+a {
+    color: #f472b6;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 13px;
+    color: #9ca3af;
+}
